@@ -68,7 +68,6 @@ Coaching and empowering stay at the core. What gains weight is clear intent, a t
 
 ## Sources
 
-- 2027 AI Leadership Roadmap: Cloud Engineering & AI SDLC (own working notes, not published)
 - [Konageski, W. – Leadership in the age of AI: How AI is Changing Leadership? (Management 3.0, June 2025)](https://management30.com/blog/leadership-in-the-age-of-ai-how-ai-is-changing-leadership/)
 - [Ünal, A. (2025) – Leadership in the age of artificial intelligence. bmij 13(4): 2406–2418](https://doi.org/10.15295/bmij.v13i4.2660)
 - [HPI d-school – Leadership in the Age of AI: Precision and Paradox (March 2025)](https://hpi.de/en/d-school/article/leadership-in-the-age-of-ai-precision-and-paradox/)

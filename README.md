@@ -18,7 +18,6 @@ The write-up summarises the sources below in its own words and links to them. No
 - [HPI d-school – Leadership in the Age of AI: Precision and Paradox (March 2025)](https://hpi.de/en/d-school/article/leadership-in-the-age-of-ai-precision-and-paradox/)
 - [McKinsey – Building leaders in the age of AI (January 2026)](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/building-leaders-in-the-age-of-ai)
 - [Egon Zehnder & Kearney – Leadership in the Age of AI (January 2024)](https://www.egonzehnder.com/leadership-in-the-age-of-ai)
-- 2027 AI Leadership Roadmap: Cloud Engineering & AI SDLC (own working notes, not published)
 
 ## Disclaimer
 
