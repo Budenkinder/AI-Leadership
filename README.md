@@ -1,5 +1,7 @@
 # AI Leadership
 
+<p align="center"><img src="docs/images/ai-leadership-cover.png" alt="AI Leadership cover: an engraved compass with a blue needle pointing the direction" width="420"></p>
+
 ## Leadership skills and attitudes for the AI transition
 
 Author: Resul Kocyigit · Current version: [PDF](AI-Leadership.pdf) · Last updated: 2026-11-30
